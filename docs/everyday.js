@@ -1,0 +1,69 @@
+units[0][2]='Have you ever added up the cost of two things at a shop? A computer can help. You tell it the prices and ask it to add them. It follows your instructions and shows the total. Let’s give each of those steps a name.'
+units[1][2]='Imagine carrying your computer to class. Would it fit in your bag? Now imagine writing a long letter at home. Would you like a big screen? Start with what you want to do. You don’t need to know any brand names.'
+units[2][2]='Picture a desk. You work on a letter, spread papers across the desk and put the finished letter in a drawer. Your computer has parts that do similar jobs. The parts you can touch are called hardware. The instructions they follow are called software.'
+units.push(
+['A calm start and finish','Practise turning on a computer and finishing your work without losing a letter.',
+'We’ll use a pretend Windows computer. None of the buttons here will turn off your device. Take your time and watch the message on the screen.',
+['Power button|Look for a circle with a short line at the top. Press it once and let go. Give the computer time to wake up.','Sign in|When the welcome screen appears, use your own device sign-in method. Keep your PIN private. Our practice screen needs no personal details.','Save your work|Saving keeps a copy of your work. In a writing app, choose File, then Save. If asked, choose a folder and a name.','Shut down|When you are ready to finish, open the Windows Start menu. Choose Power, then Shut down. Wait until the computer finishes. Sleep is for a short pause. Restart turns the computer off and back on.'],
+'Start the pretend computer, open the practice letter and save it. Then follow the hints to shut down.',
+'Find the power symbol on your computer without pressing it. If you are using Windows, open Start and find Power. Press Esc to close the menu. Keep your real computer on while learning.',
+'If the screen stays dark, give it a moment. Check whether the screen itself is switched on. Ask for help if you are unsure.','Tell someone how you would protect a half-written letter before finishing for the day.',
+[['What should you do after pressing the power button once?','Keep pressing','Wait for the welcome screen','Unplug it',1,'Starting up can take a little time. One press is enough.'],['You just wrote a letter. What should you do before closing it?','Save it','Switch off the screen','Hide the window',0,'Saving keeps a copy you can open again.'],['Which Windows option finishes your session and turns off the computer?','Restart','Sleep','Shut down',2,'Shut down turns it off. Restart starts it again.']]],
+['Meet your mouse','Move the little arrow on the screen, select an item and see its options.',
+'Think of pointing to something with a finger. Moving a mouse lets you point at something on the screen. The little arrow is called the pointer. You can move it without pressing anything.',
+['Hold it gently|Rest your hand on the mouse. Slide it slowly on a flat surface. Pause when the arrow reaches your target.','Click|Press the main button once and let go. It is usually the left button. A click often selects an item.','Right-click|Press and release the secondary button, usually on the right. A small list of choices called a menu often appears.','Scroll|Roll the small wheel between the buttons to see more of a page. On a touchpad, slide two fingers gently.'],
+'Click the blue folder once. Then right-click it to see its menu. On a touch screen or keyboard, use Show options instead. Choose Open.',
+'Move the arrow over the title of this page. Stop. Move it to a blank space. Now roll the wheel down a little and back up.',
+'If you run out of space, lift the mouse gently, put it back near the middle of the desk and continue.','Point to three different words without clicking. Notice how the shape of the pointer can change.',
+[['Which action moves the pointer?','Sliding the mouse','Pressing Enter','Turning the wheel',0,'Slide the mouse gently across your desk.'],['How can you see an item’s menu?','Switch off the monitor','Right-click the item','Type its name',1,'The secondary button often opens a list of choices.'],['How can you see more of a long page?','Close it','Double-click a word','Scroll down',2,'Scrolling moves the page so you can read more.']]],
+['Steady hands, one step at a time','Practise pointing, double-clicking and moving a file to a folder.',
+'A steady movement is more useful than a fast one. This practice has no timer. If you miss a target, simply try again.',
+['Point and click|Move first, stop, then press and release.','Double-click|Keep the pointer still and click the main button twice in quick succession. On many Windows desktops this opens a file.','Drag and drop|Point at a file. Hold the main button down, move to the folder and release. You can also use the two-step alternative below.'],
+'Select the numbered circles in order. Then open the note and move it to the blue folder. All items are make-believe.',
+'Practise on this page as often as you like. Use Tab to move between buttons and Enter to choose one.',
+'If two clicks are difficult, choose the Open button. For moving the note, select it and then select the folder. Both ways count.','Repeat the exercise using the other method. Which movement felt most comfortable?',
+[['What comes first when pointing?','Press repeatedly','Move to the target','Close the app',1,'Move to the item before clicking.'],['What is a double-click?','Two quick clicks in the same place','A long press','Turning the wheel twice',0,'Keep the pointer steady for both clicks.'],['When do you release a dragged item?','Before moving','As soon as you start','Over the destination',2,'Let go over the folder to drop the item there.']]],
+['Find your way around the keyboard','Use Space, Backspace, Shift and Enter to write and correct a short message.',
+'The buttons on a keyboard are called keys. Press a key gently and let go. The blinking line in a writing area shows where your next letter will appear. It is called the cursor.',
+['Space|The long key near the bottom leaves a gap between words.','Backspace|The key often marked ⌫ removes the character just before the cursor. You can correct one letter without starting again.','Shift|Hold Shift while pressing a letter to make it a capital. Release both keys. On a phone, tap the up arrow first.','Enter|In a writing area like this one, Enter starts a new line. In some chat apps it sends a message.'],
+'The practice note has an extra x. Remove it, add a space and type Sam. Press Enter and type Hi on the next line. You can use the buttons below.',
+'Open a blank note. Type two short words with a space between them. Use Backspace to remove the last letter, then put it back.','If every letter is a capital, check Caps Lock. Tap it once to switch back to small letters.','Write a greeting on one line and a pretend name on the next. Keep real personal information out of this exercise.',
+[['Which key leaves a gap?','Shift','Space','Backspace',1,'Space separates words.'],['Which key removes the letter just before the cursor?','Backspace','Enter','Shift',0,'Backspace helps you fix one small mistake.'],['How can you type a capital M on a computer?','Press Space and M','Press Enter','Hold Shift and press M',2,'Shift changes the letter while you hold it.']]],
+['Type a short shopping note','Practise capital letters, spaces, numbers and a full stop. Check your work at your own pace.',
+'Imagine writing down what you need from a shop. A short list gives you a reason to practise. Look at one small group of letters at a time.',
+['Letters and numbers|Use the letter keys for words and the number row for quantities. Some keyboards need Shift for numbers.','Symbols|A full stop looks like a small dot. Look for it on your keyboard. The place of a symbol can vary by language.','Accuracy|Compare what you typed with the example. A space counts as a character too. Take your time and correct anything you want.'],
+'Copy the shopping note exactly. The meter compares each position with the whole example. You can correct it as often as you like.',
+'Write a short list in a blank note. Try “2 apples” and “1 bread roll”. Read it back slowly.','If the first few letters match but the rest look different, check for a missing or extra space.','Make a new list with three items. Include a number and a full stop. Read it back to check each quantity.',
+[['What separates two words?','A space','A capital letter','A number',0,'A space makes the words easy to read.'],['What is the last symbol in “Milk.”?','A comma','A full stop','A question mark',1,'The small dot ends the sentence.'],['You notice a typing mistake. What can you do?','Give up','Type faster','Pause and correct it',2,'Taking time to correct a mistake is part of learning.']]])
+const hints=[
+'Choose 6 in the first box, + in the middle and 3 in the last box. Then select Calculate.',
+'Think of a desktop as a fixed workstation, a laptop as a folding computer and a tablet as a screen you can hold.',
+'Choose Type a letter, then Save, then Simulate power loss. The saved letter stays on the SSD.',
+'Follow the message on the pretend screen. Save the letter before opening Start.',
+'Choose the folder, then Show options, then Open. You can use these buttons even without a mouse.',
+'Choose circle 1, then 2, then 3. Open the note. Select the note once and then the folder.',
+'Try the keys below in order. Backspace, Space, S, a, m, Enter, H, i.',
+'Type Milk followed by a space, the number 2, another space and L followed by a dot.']
+function simpleLab(i){
+let view=''
+if(i===3)view='<div id="machine" class="screen">'+powerView(0)+'</div>'
+if(i===4)view='<div class="pad"><button id="file" onclick="pick()" oncontextmenu="event.preventDefault();pick();optionsMenu()">▰ &nbsp; My learning</button> <button id="options" disabled class="soft" onclick="optionsMenu()">Show options</button><div id="choices"></div></div>'
+if(i===5)view='<div id="aim" class="pad">'+[1,2,3].map(n=>'<button class="target" onclick="hit(this,'+n+')">'+n+'</button>').join('')+'</div>'
+if(i>=6)view='<div class="pad"><small>Copy this example</small><pre id="example">'+samples[i-6]+'</pre><label for="writing">Your practice note</label><textarea id="writing" autocomplete="off" autocapitalize="off" spellcheck="false" oninput="compare('+i+')">'+(i===6?'HiX':'')+'</textarea><div class="keys">'+(i===6?['Backspace','Space','S','a','m','Enter','H','i']:['M','i','l','k','Space','2','L','.','Backspace']).map(k=>'<button class="soft" onclick="typeKey(this,'+i+')">'+k+'</button>').join('')+'</div><progress id="meter" max="100" value="0" aria-label="Character match"></progress></div>'
+return view+'<div id="feedback" role="status"></div><button class="soft" onclick="move('+i+',1)">Practise again</button>'}
+const el=id=>document.getElementById(id)
+function powerView(n){return '<small>Practice computer</small><p aria-live="polite">'+['The computer is off. Press the power button once.','Welcome. Open your practice letter.','Your letter has changes. Save a copy.','Letter saved. Open the Start menu.','Choose Power in the Start menu.','Finish for the day. Choose Shut down.','Computer off · Your letter is saved.'][n]+'</p>'+(n<6?'<button onclick="power('+(n+1)+')">'+['⏻ Power button','Open letter','Save','Start','Power','Shut down'][n]+'</button>':'')}
+function power(n){el('machine').innerHTML=powerView(n);el('machine').querySelector('button')?.focus();if(n===6)feedbackFor(3,true,'You saved the letter and shut down in the right order.')}
+function pick(){el('file').setAttribute('aria-pressed','true');el('options').disabled=false;feedbackFor(4,false,'Folder selected. Right-click it or choose Show options.')}
+function optionsMenu(){el('choices').innerHTML='<button onclick="feedbackFor(4,true,&quot;You opened the folder. The menu gave you a choice.&quot;)">Open</button>';el('choices').firstChild.focus()}
+function hit(b,n){let a=el('aim');if(n!==a.querySelectorAll(':disabled').length+1)return feedbackFor(5,false,'Find the smallest circle number still available. There is no hurry.');b.disabled=true;if(n<3){feedbackFor(5,false,'You found '+n+'. Now choose '+(n+1)+'.');return}
+a.innerHTML='<button ondblclick="openNote()">Note.txt</button> <button class="soft" onclick="openNote()">Open note</button>';feedbackFor(5,false,'Double-click Note.txt or choose Open note.')}
+function openNote(){el('aim').innerHTML='<button id="note" draggable="true" ondragstart="event.dataTransfer.setData(&quot;text/plain&quot;,&quot;note&quot;);selectNote()" onclick="selectNote()">Note.txt</button> <button id="dest" ondragover="event.preventDefault()" ondrop="event.preventDefault();placeNote()" onclick="placeNote()">▰ Folder</button>';feedbackFor(5,false,'Drag the note to the folder or choose the note and then the folder.')}
+function selectNote(){el('note').setAttribute('aria-pressed','true');feedbackFor(5,false,'Note selected. Move it into the folder.')}
+function placeNote(){if(!el('note').hasAttribute('aria-pressed'))return feedbackFor(5,false,'Choose Note.txt first.');el('aim').textContent='▰ Folder → Note.txt';feedbackFor(5,true,'You moved the note into its folder.')}
+const samples=['Hi Sam\nHi','Milk 2 L.']
+function typeKey(b,i){let t=el('writing'),k=b.textContent;if(k==='Backspace')t.value=t.value.slice(0,-1);else t.value+=k==='Space'?' ':k==='Enter'?'\n':k;compare(i)}
+function compare(i){let v=el('writing').value,s=samples[i-6],m=0,k=0;for(let j=0;j<s.length;j++)if(v[j]===s[j])m++;while(k<s.length&&s[k]===v[k])k++
+let pct=Math.floor(100*m/Math.max(v.length,s.length));el('meter').value=pct
+let c=s[k],key=c===' '?'a space':c==='\n'?'a new line with Enter':'“'+c+'”'
+feedbackFor(i,v===s,pct+'% match · '+(v===s?'Every character matches. Take a moment to read your note.':k===s.length?'Remove the extra characters at the end.':'At position '+(k+1)+', try '+key+'.'))}

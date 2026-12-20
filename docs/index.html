@@ -1,140 +1,77 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MichaelTech Academy | Learn Computer Skills from Scratch</title>
-  <meta name="description" content="MichaelTech Academy helps beginners learn computer skills from scratch, pass exams, and earn certificates." />
-  <link rel="stylesheet" href="assets/css/styles.css" />
-</head>
-<body data-page="home">
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="index.html">
-        <span class="brand-mark">M</span>
-        <span>
-          <strong>MichaelTech Academy</strong>
-          <small>Learn. Practice. Pass. Earn.</small>
-        </span>
-      </a>
-      <nav class="nav">
-        <a href="index.html" data-i18n="nav.home">Home</a>
-        <a href="courses.html" data-i18n="nav.courses">Courses</a>
-        <a href="student-login.html" data-i18n="nav.login">Student Login</a>
-        <a href="admin-login.html" data-i18n="nav.admin">Admin</a>
-        <a href="certificate-preview.html" data-i18n="nav.certificate">Certificate</a>
-        <a href="#contact" data-i18n="nav.contact">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <select id="languageSwitcher" aria-label="Language switcher">
-          <option value="en">EN</option>
-          <option value="de">DE</option>
-        </select>
-        <a class="btn btn-gold" href="student-register.html" data-i18n="cta.getStarted">Get Started</a>
-      </div>
-    </div>
-  </header>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>MichaelTech Computer Academy · Early Access</title><link rel=icon href=favicon.svg>
+<link rel="stylesheet" href="visuals.css"><style>
+*{box-sizing:border-box}body{margin:0;color:#0b1f3a;font:17px/1.55 system-ui;background:#fff}header,footer,.wrap{width:min(1140px,91%);margin:auto}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}header{padding:21px 0}header img{display:block;width:225px}nav{gap:26px}a{color:inherit;text-decoration:none;font-weight:600;font-size:15px}a:hover,nav a[aria-current]{color:#2157d0}button,.btn{font:600 16px system-ui;display:inline-block;cursor:pointer;border:0;background:#2058d8;color:white;border-radius:10px;padding:16px 21px}button:hover,.btn:hover{background:#143f9e;color:white}.soft{background:#eaf1ff;color:#164ab6}section{background:linear-gradient(112deg,#f6faff,#e3eeff);padding:70px 0}.hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:6%}h1,h2,h3{line-height:1.1;letter-spacing:-.04em;margin:16px 0}h1{font-size:clamp(40px,5vw,68px)}h2{font-size:36px}h3{font-size:24px}em{font-style:normal;color:#2058d8}p{color:#475d78;max-width:52ch;margin:18px 0 28px}.eyebrow,small{font-weight:700;font-size:12px;letter-spacing:1.6px;color:#2058d8;text-transform:uppercase}.window,.card{background:white;border:1px solid #d8e2f2;border-radius:20px;padding:26px}.window{box-shadow:0 25px 48px #2a539b1c;border:6px solid #ffffffa0;background-clip:padding-box;outline:1px solid #cbdcf7}.bar{border-bottom:1px solid #e2e9f3;padding-bottom:15px;font-size:14px;font-weight:650}.dots{color:#aabedc;letter-spacing:3px}.choices{display:flex;gap:10px;margin:18px 0}.choices button{background:#f3f7ff;color:#16345c;flex:1;padding:14px 4px;font-size:15px;border:2px solid transparent}.choices button:hover{border-color:#2563eb}.choices button:disabled{opacity:.55}.choices button.win{opacity:1;background:#e1faee;border-color:#047857}svg{display:block;width:72px;margin:0 auto 8px}.hint{font-size:15px;color:#425977;min-height:48px}.block{padding:52px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.card{display:flex;align-items:start;flex-direction:column}.card p{margin:0 0 24px;font-size:16px}.card a{margin-top:auto;color:#2058d8}.badge{padding:6px 11px;border-radius:8px;letter-spacing:1px}.card:nth-child(1) .badge{background:#eaf1ff}.card:nth-child(2) .badge{background:#dff7ef;color:#066348}.card:nth-child(3) .badge{background:#fff3d4;color:#805311}footer{border-top:1px solid #dde6f0;padding:28px 0;font-size:14px;color:#49627e}.sheet{max-width:800px;margin:auto}.sheet h1{font-size:40px}.sheet .window{margin-top:26px}.sheet button{margin:6px 0}progress{width:100%;height:20px;accent-color:#047857}.cert{text-align:center;background:white;padding:6%;outline:2px solid #d4a843;outline-offset:-12px;border:6px solid #0b1f3a}.cert p{margin:18px auto}.cert img{width:230px;max-width:100%}.cert h2{font:42px Georgia}.cert strong{color:#805311}li{margin:14px 0}
+@media(max-width:820px){.grid,.hero{grid-template-columns:1fr;gap:24px}section,.block{padding:32px 0}header{justify-content:center}nav{gap:14px;justify-content:center}nav a{font-size:14px}.window,.card{padding:17px}.choices{gap:4px}.choices button{font-size:13px}svg{width:54px}.sheet h1{font-size:33px}h2{font-size:29px}.btn{padding:14px}.hero p{margin-bottom:18px}}
 
-  <main>
-    <section class="hero hero-grid">
-      <div class="container hero-content">
-        <div class="hero-copy">
-          <span class="eyebrow" data-i18n="hero.eyebrow">Professional Computer Learning Platform</span>
-          <h1 data-i18n="hero.title">Start from zero. Build real digital skills. Graduate with confidence.</h1>
-          <p class="lead" data-i18n="hero.text">MichaelTech Academy helps beginners learn computer basics, office tools, internet skills, and job-ready digital confidence through structured lessons, exams, and certificates.</p>
-          <div class="hero-actions">
-            <a href="student-register.html" class="btn btn-gold" data-i18n="hero.primary">Start Learning</a>
-            <a href="courses.html" class="btn btn-outline" data-i18n="hero.secondary">View Courses</a>
-          </div>
-          <div class="stats">
-            <div><strong>3</strong><span data-i18n="stats.levels">Levels</span></div>
-            <div><strong>12+</strong><span data-i18n="stats.lessons">Core Lessons</span></div>
-            <div><strong>1</strong><span data-i18n="stats.exam">Final Exam per Level</span></div>
-            <div><strong>100%</strong><span data-i18n="stats.certificate">Certificate Path</span></div>
-          </div>
-        </div>
-        <div class="hero-card glass-card">
-          <div class="card-badge" data-i18n="heroCard.badge">Student Journey</div>
-          <h2 data-i18n="heroCard.title">A clear path from beginner to certified.</h2>
-          <ul class="check-list">
-            <li data-i18n="heroCard.item1">Short lessons for real beginners</li>
-            <li data-i18n="heroCard.item2">Track your progress lesson by lesson</li>
-            <li data-i18n="heroCard.item3">Pass exams and unlock certificates</li>
-            <li data-i18n="heroCard.item4">Build confidence for work and life</li>
-          </ul>
-          <a class="text-link" href="student-dashboard.html" data-i18n="heroCard.link">Preview the student dashboard</a>
-        </div>
-      </div>
-    </section>
+nav{gap:18px}header img{width:195px}select,input{font:inherit;max-width:100%;padding:11px;border-radius:8px;border:1px solid #bccade;background:white;color:#0b1f3a}select{font-size:14px}form label{display:grid;gap:5px;margin:14px 0;font-weight:600}form input{width:100%;background:#f7f9ff}details{background:white;border:1px solid #d6e1f6;border-radius:14px;padding:18px;margin:12px 0}summary{cursor:pointer;font-weight:700}summary span{display:block;color:#516782;font-weight:400;font-size:15px}ol{padding-left:32px}li{border-bottom:1px solid #edf1f8;padding-bottom:9px}li a,.textlink{color:#184fc2}li small{font-size:10px;letter-spacing:1px;color:#586780}fieldset{border:0;padding:12px 0;min-width:0}legend{font-weight:bold}fieldset label{display:block;background:#f4f8ff;padding:12px;border-radius:10px;cursor:pointer;font-weight:400}fieldset input{width:auto}.sheet .grid{grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}.sheet .card{padding:18px}.sheet h3{font-size:21px}.banner{background:#0b1f3a;color:white;padding:11px;text-align:center;font-size:14px}.banner a{color:#9dccff}.hint{margin:10px 0}.sheet .window{margin-bottom:20px}nav .btn{padding:11px 16px}nav .btn[aria-current]{color:white}.cert{overflow-wrap:anywhere}.sheet input[type=search]{width:100%;margin-bottom:10px}footer{gap:14px}h1{font-size:clamp(38px,4.55vw,62px)}@media(max-width:1040px){header{justify-content:center}nav{justify-content:center;gap:12px}}@media(max-width:540px){nav .btn,nav a{font-size:13px}nav{gap:10px}header{padding:14px 0}.sheet h1{font-size:31px}section{padding:26px 0}.window{padding:13px}.sheet h2{font-size:25px}header img{width:184px}.card{padding:18px}.bar{font-size:13px}}
+.term,.trace,#feedback:not(:empty){margin:14px 0;padding:16px;border-left:4px solid #2563eb;background:#f0f6ff;border-radius:6px}.steps,.math{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.steps button{padding:12px 16px}button:disabled{cursor:default;opacity:.45}.sheet h2{margin-top:30px}.sheet{overflow-wrap:anywhere}.sheet .window{padding:clamp(14px,3vw,34px)}@media(max-width:500px){.steps button{font-size:14px;padding:10px}.steps{gap:4px}.math select{padding:9px}}
+.promise{background:#0b1f3a;color:white;padding:clamp(36px,5vw,72px) 0}
+.promise .wrap{display:grid;grid-template-columns:1fr 1.12fr;gap:7%;align-items:center}
+.promise small{color:#9ec5ff}.promise h2{font-size:clamp(32px,3.5vw,48px);margin:14px 0 24px}
+.promise blockquote{margin:0;font:italic clamp(22px,2vw,29px)/1.4 Georgia,serif;color:#fff}
+.promise p{color:#e3edff;margin:18px 0 0}.promise .pledge{padding-left:9%;border-left:2px solid #d4a843}
+.pledge p:first-child{margin:0}.pledge strong{color:white}.pledge p{line-height:1.75}
+@media(max-width:760px){.promise .wrap{grid-template-columns:1fr;gap:24px}.promise .pledge{padding-left:16px}}
 
-    <section class="section trust">
-      <div class="container split">
-        <div>
-          <span class="eyebrow" data-i18n="why.eyebrow">Why MichaelTech Academy</span>
-          <h2 data-i18n="why.title">More than random tutorials — this is a structured journey.</h2>
-          <p data-i18n="why.text">Many students want to learn computers but do not know where to start. MichaelTech Academy gives them a clear roadmap: learn, practice, track progress, pass exams, and earn a certificate they can be proud of.</p>
-        </div>
-        <div class="feature-grid">
-          <article class="feature-card"><h3 data-i18n="why.card1.title">Beginner Friendly</h3><p data-i18n="why.card1.text">Every lesson is written for people starting from zero.</p></article>
-          <article class="feature-card"><h3 data-i18n="why.card2.title">Career Focused</h3><p data-i18n="why.card2.text">Students learn useful skills for work, school, and daily life.</p></article>
-          <article class="feature-card"><h3 data-i18n="why.card3.title">Exam Driven</h3><p data-i18n="why.card3.text">Assessment confirms progress and readiness at every stage.</p></article>
-          <article class="feature-card"><h3 data-i18n="why.card4.title">Certificate Ready</h3><p data-i18n="why.card4.text">A premium certificate rewards completed learning paths.</p></article>
-        </div>
-      </div>
-    </section>
+.screen,.pad{padding:clamp(12px,3vw,30px);background:#eff5ff;border-radius:18px;margin:18px 0}
+.screen{text-align:center;background:#0b1f3a;border:6px solid #c4d4eb}.screen small{color:#a8ceff}.screen p{color:white;margin:20px auto}.target{border-radius:50%;width:56px;height:56px;padding:0}.target:nth-child(2){margin:64px 10px 0}.target:disabled{background:#047857;opacity:1}.pad button[aria-pressed]{outline:4px solid #047857;outline-offset:3px}#aim{display:flex;justify-content:space-around;align-items:start;flex-wrap:wrap}#writing,pre{font:600 22px/1.5 monospace;display:block;width:100%;border-radius:10px;padding:12px}#writing{min-height:108px;border:2px solid #91abcf;resize:vertical;color:#0b1f3a}pre{background:white;margin:8px 0;color:#184fc2}.keys{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}.keys button.soft{padding:10px;min-width:44px;background:white;box-shadow:0 2px 0 #9eb3d3;margin:0}.keys button.soft:hover{background:#184fc2}#feedback{line-height:1.65}.pad button{max-width:100%}button:focus-visible{outline:3px solid #047857;outline-offset:3px}
+</style><link rel="stylesheet" href="workspace.css">
+<header><a href="#home"><img src="logo-light.svg" alt="MichaelTech Computer Academy home"></a><nav id="menu"></nav></header>
+<main tabindex="-1"></main><footer>MichaelTech · Early Access <a href="#exam">Practice exam</a><a href="#about">About the academy</a><a href="#privacy">Privacy &amp; support</a></footer>
+<script src="foundation.js"></script><script src="everyday.js"></script><script src="demos.js"></script><script src="windows.js"></script><script src="explorer.js"></script><script src="workspace.js"></script><script src="catalogue.js"></script><script>
+const main=document.querySelector('main'),data=[
+['Computer basics','Organise files and find them again.','You have a class worksheet called <em>Lesson 1.pdf</em>. Which folder would you use?',['Work','School','Music'],1,'School keeps your worksheets together. A folder is a container for related files.','Look for the folder you would use for class materials.'],
+['Email & attachments','Send the right document with an email.','Your teacher needs the finished worksheet as a PDF. What should you attach?',['Lesson 1.pdf','Photo.jpg','Notes.txt'],0,'The file ending .pdf identifies the format your teacher requested. Open the file to check its contents before sending.','Look at the letters after the dot. Which file ends in .pdf?'],
+['Workplace skills','Write a clear subject line for an application.','You’re applying for an office assistant position. Choose the clearest email subject.',['Hello','Important!','Application for office assistant'],2,'Naming the role helps the reader understand the purpose of your message.','Include both the reason for writing and the job title.']]
+let done=[false,false,false];try{let v=JSON.parse(localStorage.getItem('mt-b3'));if(Array.isArray(v)&&v.length===3)done=v.map(Boolean)}catch{}
+const link=(to,t)=>'<a class="btn" href="#'+to+'">'+t+'</a>'
+function folder(i){return '<svg aria-hidden="true" viewBox="0 0 90 72"><path fill="'+['#d68c13','#2563eb','#12846d'][i]+'" d="M3 63V12Q3 5 10 5H32L42 15H78Q85 15 85 22V63Z"/><rect x="10" y="20" width="68" height="39" rx="4" fill="white"/><path fill="'+['#ffca59','#70acff','#58ceb0'][i]+'" d="M3 59L6 32Q7 26 14 26H83Q90 26 88 34L84 61Q83 67 76 67H10Q3 67 3 59"/></svg>'}
+function exercise(i){let d=data[i];return '<div class="window"><div class="row bar"><span class="dots">● ● ●</span> Practice '+(i+1)+' of 3</div><h3>'+['File your first document','Pick an attachment','Choose a subject'][i]+'</h3>'+d[2]+'<div class="choices" '+(i?'style="flex-direction:column"':'')+'>'+d[3].map((s,j)=>'<button onclick="answer('+i+','+j+',this)">'+(i?'':folder(j))+s+'</button>').join('')+'</div><div class="hint" role="status">Choose one answer. You can try again.</div></div>'}
+function answer(i,j,b){let h=document.querySelector('.hint');if(j!==data[i][4]){h.textContent=data[i][6];return}done[i]=true;try{localStorage.setItem('mt-b3',JSON.stringify(done))}catch{}document.querySelectorAll('.choices button').forEach(x=>x.disabled=true);b.className='win';h.innerHTML='<b style="color:#047857">Correct. </b>'+data[i][5]+'<br><a href="#dashboard"><em>See my progress →</em></a>'}
+function cards(){return '<div class="grid">'+data.map((d,i)=>'<article class="card"><small class="badge">Level 0'+(i+1)+(done[i]?' · Complete':'')+'</small><h3>'+d[0]+'</h3><p>'+d[1]+'</p><a href="#lesson'+i+'">'+(done[i]?'Review':'Try')+' sample lesson →</a></article>').join('')+'</div>'}
+let lang='EN',quiz=false,score=null
+const active={'0-11':0,'1-10':1,'3-0':2}
+const ui={EN:['Home','Courses','My learning','Sign in','Register','Learn from zero.','Grow with confidence.','Start your first lesson'],DE:['Start','Kurse','Mein Lernen','Anmelden','Registrieren','Bei null anfangen.','Mit Vertrauen wachsen.','Erste Lektion starten'],FR:['Accueil','Cours','Mon parcours','Connexion','Inscription','Partir de zéro.','Gagner en confiance.','Commencer la leçon'],TI:['መእተዊ','ኮርሳት','ትምህርተይ','እቶ','ተመዝገብ','ካብ ዜሮ ተማሃር።','ብምትእምማን ዕበ።','ቀዳማይ ትምህርቲ ጀምር']}
+function list(q=''){
+return lessons.map((arr,i)=>{
+let rows=arr.map((s,j)=>{
+if(!s.toLowerCase().includes(q.toLowerCase())&&!titles[i].toLowerCase().includes(q.toLowerCase()))return ''
+let a=active[i+'-'+j]
+return '<li value="'+(j+1)+'">'+(i===0&&j<17?'<a href="#unit'+j+'">'+s+' · '+(state.scores[j]===3?'Passed':state.practice[j]?'Resume':'Start')+' →</a>':a===undefined?s+' <small>Planned</small>':'<a href="#lesson'+a+'">'+s+' · '+(a?'Try exercise':'Open lesson')+' →</a>')+'</li>'}).join('')
+return rows?'<details '+(q||location.hash==='#level'+i?'open':'')+'><summary>0'+(i+1)+' &nbsp; '+titles[i]+(i===5?' · IT Support':'')+'<span>'+arr.length+' lessons planned · '+hours[i]+' estimated hours</span></summary><ol>'+rows+'</ol></details>':''}).join('')||'<p>No matches. Try “folder” or “email”.</p>'}
+const check=[['What is a folder for?','Organising files','Turning off the computer','Sending messages',0],['Which item is a file?','A keyboard','A mouse','Notes.txt',2],['Where would you keep a class worksheet?','Music','School','Holiday photos',1],['Which attachment is a PDF?','Notes.pdf','Notes.jpg','Notes.txt',0],['Which subject clearly describes a job application?','Hi','Application for IT support','Please read',1]]
+function test(ex){let set=ex?check:check.slice(0,3);return '<form class="window" onsubmit="grade(event,'+ex+')">'+set.map(([q,...a],i)=>'<fieldset><legend>'+(i+1)+'. '+q+'</legend>'+a.slice(0,3).map((s,j)=>'<label><input required type=radio name=q'+i+' value='+j+'> '+s+'</label>').join('')+'</fieldset>').join('')+'<button>Check answers</button><div role=status id=result></div></form>'}
+function grade(e,ex){e.preventDefault();let f=new FormData(e.target),points=0,report=(ex?check:check.slice(0,3)).map((a,i)=>{let ok=+f.get('q'+i)===a[4];points+=+ok;return '<li>'+(ok?'Correct':'Review')+' · '+a[1+a[4]]+'. '+['A folder groups related documents.','The .txt ending identifies a text document.','A subject label makes the worksheet easier to find.','The file extension tells you the format.','The reader can see the purpose and position.'][i]+'</li>'}).join('')
+if(ex)score=points;else quiz=points===3
+let el=document.querySelector('#result');el.innerHTML='<h3>'+points+' / '+(ex?5:3)+' · '+(points>=(ex?4:3)?'Well done':'Review and retry')+'</h3><ol>'+report+'</ol>'+link(ex?'dashboard':'exam',ex?'My learning':'Try the practice exam');el.scrollIntoView()}
+const promiseBlock=`<section class="promise" aria-labelledby="dignity"><div class="wrap">
+<div><small>Our promise to every student</small><h2 id="dignity">Learning with Dignity</h2>
+<blockquote>“Technology should empower people. Learning should never make anyone feel small.”</blockquote>
+<p>At MichaelTech, you are loved and respected exactly as you are. Thank you for trusting us with your first steps.</p></div>
+<div class="pledge"><p>You are never too old to learn.<br>You are never too slow to succeed.<br>You are never wrong for asking questions.</p>
+<p>You do not need previous experience.<br>You do not need to be perfect.<br>You only need the willingness to begin.</p>
+<p><strong>We will meet you where you are and walk with you, step by step.</strong></p>
+<p>When something on the screen goes wrong, take a breath. You can try again, ask for help or come back tomorrow. Every skill you’ve learned is still yours.</p></div>
+</div></section>`
+function render(){clearInterval(clock);clock=null;
+let r=location.hash.slice(1)||'home',n=done.filter(Boolean).length,u=ui[lang],b=''
+document.querySelector('nav').innerHTML=['home','courses','dashboard','about'].map((x,i)=>'<a '+(x===r?'aria-current="page"':'')+' href="#'+x+'">'+(i===3?'About':u[i])+'</a>').join('')+'<select aria-label="Navigation language" onchange="lang=this.value;render()">'+Object.keys(ui).map(x=>'<option '+(x===lang?'selected':'')+'>'+x+'</option>').join('')+'</select>'
 
-    <section class="section dark-section">
-      <div class="container">
-        <div class="section-heading center">
-          <span class="eyebrow" data-i18n="journey.eyebrow">The Academy Journey</span>
-          <h2 data-i18n="journey.title">Three levels. One strong foundation for digital confidence.</h2>
-        </div>
-        <div class="level-grid">
-          <article class="level-card"><span class="level-number">01</span><h3 data-i18n="levels.one.title">Level 1: Computer Basics</h3><p data-i18n="levels.one.text">Computer parts, typing, file handling, operating system basics, and digital confidence.</p><ul><li>Keyboard & mouse</li><li>Files & folders</li><li>Windows basics</li></ul></article>
-          <article class="level-card"><span class="level-number">02</span><h3 data-i18n="levels.two.title">Level 2: Office & Internet</h3><p data-i18n="levels.two.text">Email, Word, Excel, PowerPoint, internet browsing, online safety, and practical workflows.</p><ul><li>Email & attachments</li><li>Word & Excel basics</li><li>Safe browsing</li></ul></article>
-          <article class="level-card"><span class="level-number">03</span><h3 data-i18n="levels.three.title">Level 3: Job & Professional Skills</h3><p data-i18n="levels.three.text">Professional communication, CV preparation, online applications, productivity, and digital work habits.</p><ul><li>Professional writing</li><li>CV & applications</li><li>Workplace tools</li></ul></article>
-        </div>
-      </div>
-    </section>
+if(r==='home'){
+main.innerHTML='<section><div class="wrap hero"><div><small>Early Access · 17 free lessons</small><h1>'+u[5]+'<br><em>'+u[6]+'</em></h1><p>You’re welcome here, exactly as you are. Start with 17 English lessons at your own pace. More lessons are on the way. Thank you for learning with us.</p>'+link('unit0',u[7]+' →')+'<p style="margin:12px 0 0;font-size:14px">No account needed · Progress stays in this browser</p></div>'+exercise(0)+'</div></section>'+promiseBlock+'<section class="wrap values" aria-labelledby="educational"><small>How we teach</small><h2 id="educational">Our Educational Promise</h2><ol><li>What learners can see, <strong>we will illustrate.</strong></li><li>What learners can practise, <strong>we will demonstrate.</strong></li><li>What learners find difficult, <strong>we will explain patiently.</strong></li><li>What learners achieve, <strong>we will celebrate.</strong></li></ol><a class="textlink" href="#unit8">Try the practice desktop →</a></section><div class="wrap block"><small>Curriculum roadmap · 170 lessons planned</small><div class="row"><h2>From first click to IT support</h2><a class=textlink href="#courses">Browse all 170 topics →</a></div><div class="grid">'+titles.map((t,i)=>'<article class="card"><small class="badge">Level 0'+(i+1)+' · '+lessons[i].length+' lessons</small><h3>'+t+'</h3><p>'+['Use a mouse, type and find your files.','Send email, fill in forms and browse safely.','Create a budget and present your findings.','Prepare a CV and manage a working week.','Analyse data and troubleshoot common issues.','Handle a support ticket from first call to resolution.'][i]+'</p><a href="#level'+i+'">See lesson plan →</a></article>').join('')+'</div></div>'}
+else{
+if(/^unit(?:[0-9]|1[0-6])$/.test(r))b=foundation(+r.slice(4))
+else if(r==='courses'||/^level[0-5]$/.test(r))b='<small>6 levels · 170 topics · 375 estimated hours</small><h1>Course catalogue</h1><p>Open a level to see its full plan. Start with lessons 1–17 in Computer Foundation. Two short exercises are also available. The remaining topics are planned.</p><input type=search placeholder="Search topics, e.g. Excel" aria-label="Search lessons" oninput="document.querySelector(\'#topics\').innerHTML=list(this.value.trim())"><div id=topics>'+list()+'</div>'
 
-    <section class="section">
-      <div class="container">
-        <div class="section-heading center">
-          <span class="eyebrow" data-i18n="how.eyebrow">How it works</span>
-          <h2 data-i18n="how.title">A simple path from learning to certification.</h2>
-        </div>
-        <div class="steps">
-          <article><strong>1</strong><h3 data-i18n="how.step1.title">Register</h3><p data-i18n="how.step1.text">Create your account and choose your learning level.</p></article>
-          <article><strong>2</strong><h3 data-i18n="how.step2.title">Study</h3><p data-i18n="how.step2.text">Complete lessons with practical examples and tasks.</p></article>
-          <article><strong>3</strong><h3 data-i18n="how.step3.title">Track Progress</h3><p data-i18n="how.step3.text">See what is finished and what is still ahead.</p></article>
-          <article><strong>4</strong><h3 data-i18n="how.step4.title">Pass Exam</h3><p data-i18n="how.step4.text">Show your understanding through the final assessment.</p></article>
-          <article><strong>5</strong><h3 data-i18n="how.step5.title">Earn Certificate</h3><p data-i18n="how.step5.text">Receive your premium certificate of completion.</p></article>
-        </div>
-      </div>
-    </section>
+else if(r==='dashboard')b='<small>Learning dashboard · Early Access</small><h1>My learning</h1>'+panel()+'<h3>Extra practice</h3><b>'+n+' of 3 practice activities complete</b><progress max=3 value="'+n+'" aria-label="Activities"></progress><p>Activities stay in this browser if storage is available. Foundation scores and notes stay on this device. Extra practice scores reset on refresh.</p>'+link(n===3?'exam':'lesson'+done.indexOf(false),n===3?'Take practice exam':'Continue learning →')+cards().replace(/Level 0/g,'Practice 0')+'<div class="window"><h3>Assessment</h3><p>Folder quiz · '+(quiz?'Passed':'Ready to practise')+'<br>Practice exam · '+(score===null?'No attempt':score+'/5')+'</p><div class=row><a href="#quiz">Review quiz →</a><a href="#exam">Practice exam →</a></div></div><button class=soft onclick="done.fill(false);score=null;quiz=false;try{localStorage.removeItem(\'mt-b3\')}catch{}render()">Reset extra practice</button>'
+else if(r==='lesson0')b='<small>Foundation · Lesson 12 of 20 · 12 minutes</small><h1>Understanding files and folders</h1><p>By the end you can tell a file from a folder, choose where to save a document and find it again. You’ll need a Windows computer for the hands-on task.</p><div class=card><h3>Think of a labelled drawer</h3>A folder is the drawer. A file is a document inside it. A path tells you where to look.<p>Documents → School → Lesson 1.pdf</p>Documents and School are folders. Lesson 1.pdf is the file. The ending .pdf tells you its format.</div>'+exercise(0)+'<h2>Try it on Windows</h2><ol><li>Press Windows + E to open File Explorer. Choose Documents.</li><li>Press Ctrl + Shift + N. Name the new folder Academy Practice and press Enter. If it already exists, open it.</li><li>Open Notepad. Type “I can find my file”. Choose File → Save As.</li><li>Choose Documents → Academy Practice. Name the file Notes.txt and save it. If asked to replace a file, cancel and choose a new name.</li><li>Close Notepad. Return to Documents, open Academy Practice and double-click your file. Check the sentence.</li></ol><details><summary>Can’t find the file?</summary>Search for Notes in Documents. Windows may hide .txt. Check the folder you chose in Save As and look in Downloads too.</details><h3>Independent challenge</h3><p>Create a second practice document called Shopping.txt in the same folder. Close the window and find both files again without using Recent.</p><p><b>Remember</b> — name the folder by topic and the file by what it contains. A useful name helps you find it tomorrow.</p>'+link('quiz','Start the 3-question quiz →')
+else if(/^lesson[12]$/.test(r)){let j=+r.slice(-1);b='<small>Short practice · Level '+(j===1?2:4)+'</small><h1>'+data[j][0]+'</h1><p>'+(j===1?'An attachment is a file sent with a message. Select the paperclip, choose the file and check its name.':'A clear subject tells the reader why you are writing. Include the job title when applying.')+'</p>'+exercise(j)+'<p>'+(j===1?'Try attaching a practice PDF to an unsent email draft.':'Write a subject line for a receptionist application.')+'</p>'}
+else if(r==='quiz'||r==='exam')b='<small>Practice only · No credential issued</small><h1>'+(r==='quiz'?'Files and folders quiz':'Sample examination')+'</h1><p>'+(r==='quiz'?'Aim for three correct answers.':'Four of five correct answers meet the practice target.')+' Review the explanations and retry as often as you like.</p>'+test(r==='exam')
+else if(r==='privacy')b='<small>Early Access</small><h1>Privacy and support</h1><p>MichaelTech Computer Academy is an educational project by Michael Afewerki. For help or corrections, contact <a href="mailto:info@michaeltech.ch">info@michaeltech.ch</a>. Please leave out passwords and private documents.</p><h2>Your learning data</h2><p>This edition has no student accounts, certificate issuance or tracking scripts. The exercises use fictional files. This app keeps progress, answers and notes in this browser on this device. Anyone using the same browser profile may see them. Avoid private details. Use the same browser to return.</p><button onclick="clearLearning()">Clear my learning data</button><p id="clearStatus" role="status"></p><h2>Hosting</h2><p>The public edition uses GitHub Pages. Its hosting provider receives web requests, including your IP address. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>'
 
-    <section class="section certificate-section">
-      <div class="container certificate-wrap">
-        <div>
-          <span class="eyebrow" data-i18n="cert.eyebrow">Premium Gold Elegant Style</span>
-          <h2 data-i18n="cert.title">A certificate students will be proud to keep and share.</h2>
-          <p data-i18n="cert.text">When a student completes a level and passes the final exam, MichaelTech Academy issues a premium certificate of completion with a gold-accent design, student details, and completion record.</p>
-          <a href="certificate-preview.html" class="btn btn-gold" data-i18n="cert.button">Preview Certificate</a>
-        </div>
-        <div class="certificate-preview gold-frame"><div class="certificate-paper"><p class="cert-kicker">MichaelTech Academy</p><h3>Certificate of Completion</h3><p class="cert-name">Student Name</p><p>has successfully completed</p><p class="cert-level">Level 1: Computer Basics</p><div class="cert-sign"><span>Founder Signature</span><span>Verified</span></div></div></div>
-      </div>
-    </section>
-
-    <section class="section cta-band" id="contact">
-      <div class="container split">
-        <div><span class="eyebrow">Contact</span><h2>Ready to grow MichaelTech Academy?</h2><p>This Pro starter includes the frontend, backend structure, and database setup plan for your real platform. Use it as the foundation for your student business.</p></div>
-        <div class="contact-card"><p><strong>Email:</strong> info@michaeltech.ch</p><p><strong>Website:</strong> michaeltech.ch</p><p><strong>Goal:</strong> Computer learning from scratch to certificate</p></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer"><div class="container footer-wrap"><div><strong>MichaelTech Academy</strong><p>Computer learning from zero to certificate.</p></div><div class="footer-links"><a href="courses.html">Courses</a><a href="student-login.html">Student Login</a><a href="admin-login.html">Admin</a><a href="certificate-preview.html">Certificate</a></div></div></footer>
-  <script src="assets/js/translations.js"></script>
-  <script src="assets/js/app.js"></script>
-</body>
-</html>
+else b='<small>About MichaelTech</small><h1>Digital knowledge for everyone</h1><p>Michael Afewerki founded MichaelTech Computer Academy to help people use technology independently. His work in IT support and community education shapes how we teach.</p><h3>Our vision</h3><p>Everyone can take part in digital life, whatever their starting point.</p><h3>Our mission</h3><p>Teach one useful task at a time, from opening a file to solving a customer’s technical problem.</p><h3>Our values</h3><p>Education before profit. Patience with beginners. Honest assessment. Respect for privacy. Every mistake deserves a helpful explanation.</p>'+link('courses','Explore courses')
+if(/^unit(?:[0-9]|1[0-6])$/.test(r)){let i=+r.slice(4);main.innerHTML=workspace(i,b);mountDesk(i)}else main.innerHTML='<section><div class="wrap sheet">'+b+'</div></section>'}
+if(lang!=='EN')main.insertAdjacentHTML('afterbegin','<div class=banner>'+({DE:'Vorschau der Navigation · Inhalte auf Englisch',FR:'Aperçu de la navigation · Contenu en anglais',TI:'ትሕዝቶ ብእንግሊዝኛ'})[lang]+'</div>')
+scrollTo(0,0)}
+window.onhashchange=render;render()
+</script></html>
