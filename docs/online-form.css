@@ -1,0 +1,33 @@
+.core .fw{padding:0;background:white;border:1px solid #c8d8eb;border-radius:19px;overflow:hidden;box-shadow:0 12px 30px #132f560e;margin:18px 0;scroll-margin-top:15px}
+.fwTop,.fwTrack,.fwCard,.fwActions,.fw dl>div{display:flex;align-items:center;gap:10px}
+.fwTop{padding:15px 5%;background:linear-gradient(112deg,#132d58,#215681);color:white;font-weight:680;flex-wrap:wrap}
+.fwTop span{margin-left:auto;font-size:.86em;font-weight:500;color:#d9edff}
+.core .fwTop svg{margin:0;width:25px;height:25px}
+.core .fwTrack{list-style:none;padding:0;margin:0;gap:0;background:#f4f8fe;font-size:.85em;font-weight:650}
+.fwTrack li{margin:0;flex:1;text-align:center;border-bottom:3px solid #dce7f6;color:#526682;padding:10px 2px}
+.fwTrack li[aria-current]{color:#154ac0;background:#e7f0ff;border-color:#215bd6}
+.fwBody{padding:20px 5% 8px}
+.core .fwCoach h3{margin:5px 0 8px;outline:none;font-size:1.3em}
+.core .fwCoach p{margin:0;line-height:1.48;max-width:none}
+.fwCard{background:linear-gradient(100deg,#e2f7f0,#ecf8fb);color:#14544f;border:1px solid #b9e4d9;padding:13px 16px;border-radius:12px;margin:15px 0;flex-wrap:wrap;font-size:.95em}
+.fwCard span{display:grid;place-items:center;background:#116958;color:white;width:42px;height:42px;border-radius:50%;font-weight:650}
+.fwCard div:last-child{margin-left:auto;text-align:right}
+.fwTip,.fwSafe{font-size:.85em;color:#465c7c}
+.fwSafe{padding:4px 5% 17px}
+.fwGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin:12px 0}
+.core .fwGrid>div,.core .fwGrid fieldset{min-width:0;padding:6px;border:0;margin:0}
+.fwGrid .fwFocus{outline:2px solid #255ed8;border-radius:10px;background:#f1f6ff}
+.core .fwGrid label,.core .fwGrid legend,.core .fwOpt{display:block;background:transparent;margin:0;padding:0;color:#19395e;font-size:.94em;font-weight:620}
+.core .fwGrid legend{padding-top:6px}
+.core .fwGrid input:not([type=radio]),.core .fwGrid select{box-sizing:border-box;width:100%;font:inherit;background:#fff;border:1px solid #91aacc;border-radius:9px;padding:10px;color:#132d50;opacity:1;margin-top:6px;height:47px}
+.core .fwGrid fieldset label,.core .fwOpt{display:inline-flex;align-items:center;gap:6px;font-weight:480;min-height:44px;margin-right:12px}
+.core .fw input:is([type=checkbox],[type=radio]){width:20px;height:20px;margin:0;accent-color:#215ad0;flex:none;appearance:auto}
+.fw [id$=Msg]:not(:empty),#fwAlert:not(:empty){color:#973128;padding:6px 0;font-size:.9em}
+.core .fw [aria-invalid=true]{border-color:#b84135}
+.fwActions{flex-wrap:wrap;border-top:1px solid #dce6f5;margin-top:12px;padding-top:15px}
+.fwActions button{margin:0;padding:12px 15px}
+.fwActions .primary{margin-left:auto}
+.fw dl>div{justify-content:space-between;border-bottom:1px solid #e1eaf5;padding:11px 0;flex-wrap:wrap}
+.fw dd{margin:0;font-weight:650;overflow-wrap:anywhere}
+.core .fw :is(button,input,select):focus-visible{outline:3px solid #5687ec;outline-offset:2px}
+@media(max-width:650px){.fwGrid{grid-template-columns:1fr;gap:6px}.core .fwTrack{font-size:.77em}.fwActions .primary{width:100%}.fwCard span{display:none}.fwCard{padding:10px;overflow-wrap:anywhere}.fwTop span{font-size:.8em}.fwTop{gap:6px}.fwBody{padding:15px 4% 8px}.fwTrack li{overflow-wrap:anywhere}}

@@ -1,0 +1,59 @@
+.desk .core:has(.ax) .window>h1{font-size:clamp(1.75rem,2.35vw,2.45rem);margin:8px 0 16px;line-height:1.12}
+.core .atlasMeaning{border:0;border-radius:16px;background:linear-gradient(115deg,#e9f2ff,#f1f9fe);padding:16px 19px;display:flex;gap:15px;align-items:flex-start;margin:12px 0;color:#133666}
+.atlasMeaning>span{background:#2356cc;color:white;border-radius:14px;display:grid;place-items:center;flex:none;width:44px;height:44px;box-shadow:0 5px 10px #1540b022}
+.core .atlasMeaning p,.core #axNote p{font-size:1em;line-height:1.5;margin:3px 0 0;max-width:none;color:#243e5e}
+.core .ax{padding:0;margin:22px 0 16px;display:block}
+.core .ax h2{font-size:1.32em;line-height:1.25;margin:0 0 4px}
+.axGuide{color:#47617d;font-size:.94em}
+.axPanel{margin-top:14px;border:1px solid #bdcee8;border-radius:18px;overflow:hidden;background:white;box-shadow:0 10px 24px #1736650c}
+.axBar,.axLibrary,.axControls,.axStrip{display:flex;align-items:center;gap:10px}
+.axBar{background:linear-gradient(105deg,#102957,#204ba3);padding:13px 20px;color:white;font-weight:650}
+.axBar span{margin-left:auto;font-size:.82em;color:#e0ecff;font-weight:500;border:1px solid #ffffff54;border-radius:30px;padding:2px 10px}
+.axInside{padding:12px;background:#fff;display:grid;gap:5px;grid-template-columns:minmax(0,1fr)}
+.axInside .axPart{display:flex;align-items:center;gap:12px;width:100%;min-width:0;text-align:left;justify-content:flex-start;background:white;color:#183456;line-height:1.42;padding:10px 12px;border:1px solid transparent;border-bottom-color:#e3ebf6;border-radius:9px;white-space:normal;margin:0;font-size:1em;flex-wrap:wrap;font-weight:400;overflow-wrap:anywhere;transition:background .16s}
+.axInside .axPart:hover,.axInside .axPart:focus-visible{background:#ecf4ff;color:#113e8a;outline:2px solid #82b3ff;outline-offset:-2px}
+.axInside .axPart[aria-pressed=true]{border-color:#3777e5;color:#0e3982;background:#edf5ff;box-shadow:inset 3px 0 #2461d6}
+.axNum{display:inline-grid;place-items:center;height:27px;width:27px;border-radius:50%;font-size:.88em;background:#e6edf9;font-weight:700;color:#355486;flex:none}
+.axPart[aria-pressed=true] .axNum{background:#2358ce;color:white}
+.axPart b{min-width:5em}
+.axValue{flex:1 1 45%;min-width:0;white-space:pre-line}
+.axStrip{align-items:stretch;gap:6px}
+.axStrip .axPart{background:#f4f7fc;flex:1;justify-content:center;text-align:center;gap:6px;padding:10px 6px}
+.axStrip .axPart b{min-width:0}
+.axStrip .axValue{flex:1 0 100%;font-size:.93em}
+.ax0 .axStrip .axPart,.ax10 .axStrip .axPart{flex-direction:column;flex-wrap:nowrap}
+.ax0 .axStrip .axValue,.ax10 .axStrip .axValue{flex:auto}
+.ax0 svg,.axLibrary svg{width:34px;height:34px}
+.ax0 .axBar svg{width:24px;height:24px}
+.axLibrary{padding:18px;background:linear-gradient(120deg,#dbf5f1,#f1faf8);justify-content:center;border-radius:10px;color:#125c57}
+.ax2 .axStrip b{font-size:1.45em}
+.ax3 .axStrip .axValue{font-weight:bold;color:#1554aa}
+.ax5 .axP0,.ax11 .axP0{border:1px solid #b3c6e6;border-radius:24px}
+.ax6 .axP1,.ax7 .axP2{color:#913815;background:#fff5e8}
+.ax8 .axP3{align-items:flex-start;line-height:1.65}
+.ax8 .axP5{background:#e3f5ef;color:#065647}
+.axFile{display:grid;place-items:end center;width:48px;height:58px;background:linear-gradient(45deg,#bc364b,#f66d59);color:white;clip-path:polygon(0 0,70% 0,100% 24%,100% 100%,0 100%);font-size:14px;font-weight:bold;border-radius:5px;padding-bottom:6px}
+.axP2 .axFile{background:#207776}
+#axNote{padding:16px 22px;background:#eaf8f5;color:#076353;border-top:1px solid #bee4dc}
+.axControls{justify-content:space-between;margin:12px 0}
+.core .axRead{margin:10px 0}
+.core #digitalTask{scroll-margin-top:70px}
+.core .steps{margin:14px 0 0}
+.core .steps button{margin:0}
+.core .ax~.webScene{margin-top:14px}
+.core .ax~h2{font-size:1.4em}
+.core .ax~.webScene .studio h3{font-size:1.2em}
+@media(max-width:650px){
+.core .atlasMeaning{padding:13px;gap:9px}.atlasMeaning>span{width:32px;height:32px;border-radius:9px}
+.axInside{padding:6px}.axInside .axPart{gap:6px;padding:9px}.axStrip{flex-wrap:wrap}
+.axStrip .axPart{flex:1 1 42%}.ax3 .axStrip .axPart,.ax10 .axStrip .axPart{flex:1 1 100%;flex-direction:row;flex-wrap:wrap}
+.ax10 .axStrip .axValue{flex:1 1 35%}.axValue{flex-basis:100%}
+.axBar{padding:11px;font-size:.93em}#axNote{padding:12px}.axControls button{padding:10px;font-size:.92em}
+}
+.core .atlasMeaning svg,.core .axBar svg,.core .axLibrary svg,.core .axPart svg{width:24px;height:24px;display:block;margin:0;flex:none}
+.core .axPart svg,.core .axLibrary svg{width:34px;height:34px}
+.core .ax{background:none}
+.axBar{flex-wrap:wrap}
+.axInside .axPart[aria-pressed=true]{border-color:#2762c9;background:#e7f1ff;color:#103979}
+.axInside .axPart[aria-pressed=true] .axNum{background:#184fbf;color:white}
+.axInside .axPart[aria-pressed=false]:hover{background:#f0f5fc;outline-color:#afc9eb}

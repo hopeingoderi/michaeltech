@@ -1,0 +1,32 @@
+.core .pc{padding:0;margin:18px 0;background:#fff;border-radius:17px;border:1px solid #cfdaea;overflow:hidden;box-shadow:0 12px 25px #0d32610f;scroll-margin-top:14px}
+.pcGuide{padding:18px 5%}
+.core .pcGuide h3{margin:5px 0 6px;outline:none;font-size:1.26em}
+.core .pc p{margin:5px 0;max-width:none;line-height:1.5}
+.pcTools,.pcNav,.pcFoot,.pcLetter{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.pcTools{background:#142f56;color:white;font-size:.92em;padding:11px 5%}
+.pcTools b:before{content:'PDF';color:white;background:#c3384d;padding:3px 6px;font-size:12px;border-radius:4px;margin-right:8px}
+.pc .pcTools button{background:#294975;color:#fff;border:1px solid #6b89b4;font-size:14px;padding:7px 10px;margin:0}
+.pcCanvas{padding:22px;background:#e1e9f4}
+.pcPaper,.pcSaved{box-sizing:border-box;width:min(440px,100%);margin:auto;background:white;border-radius:4px;padding:5%;box-shadow:0 4px 16px #10284518;color:#253958;overflow-wrap:anywhere}
+.pcLetter{justify-content:flex-start;font-size:.8em;font-weight:650;color:#225b77}
+.pcLetter b{background:#096757;color:white;padding:5px;border-radius:7px}
+.pcPaper h4{font-size:1.3em;margin:13px 0;letter-spacing:-.035em}
+.pcMemo{background:#edf5ff;padding:13px;margin:14px 0;border-radius:7px}
+.pcMemo ol{padding-left:23px;margin:6px 0}
+.pcFoot{font-size:.82em;border-top:1px solid #d2deed;margin-top:17px;padding-top:9px;color:#536886}
+.pc .pcPaper label,.pc .pcPaper fieldset{display:block;margin:10px 0;padding:8px;background:white;color:#1e3956;font-size:1em;font-weight:500;border-radius:7px}
+.pc .pcPaper legend{padding:0;font-size:1em}
+.pc .pcPaper fieldset label{display:inline-flex;gap:4px;align-items:center;padding:5px 8px 5px 0;margin:0}
+.pc .pcPaper input[type=radio],.pc .pcPaper input[type=checkbox]{appearance:auto;accent-color:#2258d6;width:20px;height:20px;vertical-align:middle;margin:0 4px 0 0}
+.pc #pcName{width:100%;padding:9px;font:inherit;border:1px solid #7a96c0;background:#f2f7ff;color:#173e80;border-radius:5px;margin-top:5px}
+.pc .pcPaper .pcLit{outline:3px solid #2662e2;background:#f0f6ff}
+.pcZoom .pcPaper{font-size:1.22em;width:100%}
+.pcNav{padding:15px 4% 8px;justify-content:flex-start}
+.pcNav button{margin:0;padding:11px 14px}
+.pcNav .primary{margin-left:auto}
+.pcPrivacy{padding:4px 4% 15px;color:#465d7e;font-size:.84em}
+.pcFeedback:not(:empty){padding:12px 5%;background:#fff3d9;color:#774411}
+.pcSaved strong{display:block;color:#026759;margin-bottom:14px}
+.pcSaved div,.pcSaved b{display:block;background:#f2f6fc;padding:10px;margin-top:8px}
+@media(max-width:550px){.pcCanvas{padding:10px}.pcNav button{font-size:14px;padding:10px}.pcPaper{padding:13px}.pcNav .primary{width:100%}.pcTools{font-size:.85em}}
+.pc .pcLit{cursor:pointer}.pc .pcLit input,.pc .pcLit label{pointer-events:none}.pcPaper .pcLit:hover{box-shadow:0 0 0 7px #265cdb20}

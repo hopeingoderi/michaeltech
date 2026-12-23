@@ -1,0 +1,32 @@
+.core .vcRoom{background:white;border:1px solid #cbd9ed;box-shadow:0 12px 28px #1839600d;border-radius:18px;padding:0;margin:18px 0;overflow:hidden;scroll-margin-top:14px}
+.vcHead{padding:20px 5% 14px}
+.core .vcHead h3{font-size:1.35em;margin:5px 0;outline:none}
+.core .vcHead p{margin:0;line-height:1.5;max-width:none}
+.vcInvite,.vcRow,.vcTitle,.vcFoot,.vcTile b{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.vcInvite{margin:5px 5% 18px;border-radius:13px;background:linear-gradient(105deg,#e2edff,#dcf7f0);padding:20px;color:#193c60;gap:16px}
+.vcRoom svg{width:22px;height:22px;display:block;margin:0;flex:none}
+.vcRoom .vcInvite svg{width:42px;height:42px;color:#155ab9}
+.vcStage{background:#101e36;padding:15px 3% 20px;color:white}
+.vcTitle{justify-content:space-between;font-size:.9em;margin:0 0 12px}
+.vcTitle span,.vcState{color:#c3daff;font-size:.9em}
+.vcGrid{display:flex;justify-content:center;gap:10px}
+.vcTile{position:relative;display:grid;place-items:center;flex:1;max-width:340px;min-width:0;aspect-ratio:240/158;background:#293e62;border-radius:13px;overflow:hidden}
+.vcRoom .vcPortrait{display:block;width:100%;height:100%;margin:0}
+.vcInitial{display:grid;place-items:center;background:#d2e1ff;color:#173d81;font-weight:700;width:30%;aspect-ratio:1;border-radius:50%;font-size:clamp(18px,2vw,29px)}
+.vcTile b,.vcTile span{background:#101c34ed;position:absolute;left:7px;bottom:7px;padding:4px 9px;border-radius:7px;font-size:14px;gap:6px}
+.vcTile span{left:auto;right:8px;bottom:auto;top:8px;color:#ffcf5d}
+.vcRoom .vcTile b svg{width:16px;height:16px}
+.vcState{text-align:center;margin:12px 0 6px}
+.vcRow{justify-content:center;gap:10px;padding:7px 2%}
+.vcRoom .vcBtn{display:inline-flex;justify-content:center;align-items:center;gap:7px;margin:0;padding:12px 14px;font-size:15px;color:#184987;background:#eaf1fd;border-radius:11px;white-space:normal}
+.vcStage .vcBtn{background:#30466a;color:white}
+.vcRoom .vc-join,.vcRoom .vc-finish,.vcRoom .vc-preview,.vcRoom .vc-speak{background:#1e58d4;color:white}
+.vcRoom .vc-leave{background:#bb3547;color:white}
+.vcRoom .vcTarget{outline:3px solid #ffcd52;outline-offset:2px}
+.vcRoom .vcBtn:hover,.vcRoom .vcBtn:focus-visible{box-shadow:inset 0 0 0 2px #82caff;background:#1949a0;color:white}
+.vcRoom .vc-leave:hover{background:#8e2433}
+.vcFoot{padding:12px 5%}
+.vcFoot .vc-finish{margin-left:auto}
+.vcPrivacy{font-size:.85em;color:#425f7e;padding:0 5% 16px}
+#vcTip:not(:empty){padding:12px 5%;background:#fff3d6;color:#6f4210}
+@media(max-width:610px){.vcRoom .vcBtn{font-size:14px;padding:10px}.vcRoom .vcGrid{gap:6px}.vcTile b{left:3px;bottom:3px;font-size:12px;padding:2px 4px}.vcTile{min-height:118px}.vcInitial{width:44px;margin-bottom:15px}.vcRoom .vcPortrait{object-fit:cover}.vcRoom .vcRow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.vcRow .vcBtn:only-child,.vcRow .vcBtn:last-child:nth-child(odd){grid-column:1/-1}.vcRoom .vcBtn{flex-wrap:wrap}}

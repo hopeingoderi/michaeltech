@@ -1,0 +1,38 @@
+.core .trLab{padding:0;margin:18px 0;border:1px solid #ccdaed;border-radius:20px;overflow:hidden;background:white;box-shadow:0 14px 32px #1538670e;scroll-margin-top:12px}
+.trLab .trDiagram{display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:center;padding:20px 4%;background:linear-gradient(115deg,#ebf2ff,#f2fbfb);text-align:center;font-size:.93em;font-weight:650}
+.trLab .trEnd svg{display:block;width:100%;max-width:112px;height:auto;margin:0 auto 3px}
+.trTrack{color:#2153b4}
+.trTrack>div{position:relative;height:3px;margin:22px 8px;background:repeating-linear-gradient(to right,#79a1df 0 7px,transparent 7px 12px)}
+.trTrack>div:after{content:'';position:absolute;right:-2px;top:-5px;width:10px;height:10px;border:solid #2755c2;border-width:3px 3px 0 0;transform:rotate(45deg)}
+.toWeb .trTrack>div{transform:scaleX(-1)}
+.toWeb .trTrack svg{transform:scaleX(-1)}
+.trTrack span{display:grid;place-items:center;position:absolute;left:12%;top:50%;transform:translate(-50%,-50%);background:#215ad3;border:3px solid white;color:white;width:36px;height:36px;border-radius:11px;box-shadow:0 3px 9px #0c38842b}
+.trLab .trTrack svg,.trLab button svg,.trLab .trDrop svg{display:block;width:21px;height:21px;flex:none;margin:0}
+.arrived .trTrack span{left:84%;background:#087662}
+.trLab .arrived .trTrack small{color:#08634b}
+@media(prefers-reduced-motion:no-preference){.arrived .trTrack span{animation:transferFile 1.15s ease-in-out}}
+@keyframes transferFile{from{left:12%;background:#225ada}}
+.trMeter,.trControls,.trTop,.trFile,.trPages{display:flex;align-items:center;gap:9px}
+.trMeter{padding:0 5%;margin:18px 0 10px}
+.trMeter i{flex:1;background:#e2ebf7;border-radius:6px;height:5px}
+.trMeter .active{background:#2559d1}.trMeter .filled{background:#128065}
+.trExplain,.trControls,#trAdvice{padding:0 5%}
+.core .trExplain h3{margin:4px 0;font-size:1.3em;outline:none}
+.core .trExplain p{margin:0;max-width:none}
+.trPane{margin:16px 5%;border-radius:14px;overflow:hidden;border:1px solid #c9d7ea}
+.trTop{padding:11px 16px;justify-content:space-between;background:#152e58;color:white;font-size:.92em;font-weight:600;flex-wrap:wrap}
+.trTop span{font-size:.88em;color:#cde4ff}
+.trBody{padding:15px;overflow-wrap:anywhere}
+.trBody .trFile{margin:3px 0 12px;gap:13px;color:#4e6686;font-size:.94em}
+.trFile b{font-size:1.08em;color:#102c4d}
+.trFile>span{background:linear-gradient(45deg,#b42042,#e15050);color:white;clip-path:polygon(0 0,70% 0,100% 24%,100% 100%,0 100%);padding:20px 7px 5px;border-radius:4px;font-size:14px;font-weight:bold}
+.trLab button{display:inline-flex;align-items:center;justify-content:center;gap:7px;margin:4px 6px 4px 0;max-width:100%;white-space:normal;overflow-wrap:anywhere;font-size:.96em;padding:12px 15px}
+.trLab button.soft{background:#edf3fc;color:#17448f}
+.trLab button:hover,.trLab button:focus-visible{background:#163f91;color:#fff;outline:3px solid #9ac6ff;outline-offset:1px}
+.trControls{flex-wrap:wrap;margin:0 0 14px;gap:3px}
+.trDrop,.trPages,.trSuccess,.trWarning,.trCourse{background:#edf7ff;border-radius:10px;padding:14px;margin-bottom:10px}
+.trLab .trDrop svg{display:inline;vertical-align:middle;margin-right:10px}
+.trDrop{border:2px dashed #a3bfe3}
+.trPages,.trSuccess{background:#e2f8ef;color:#075b49;flex-wrap:wrap;justify-content:space-around}
+.trWarning,#trAdvice:not(:empty){background:#fff1d7;color:#6a4204;margin:10px 0;padding:12px 5%}
+@media(max-width:550px){.trLab .trDiagram{font-size:.84em;padding:16px 2%}.trLab button{font-size:.9em;padding:10px}.trBody{padding:10px}.trTrack small{letter-spacing:0}.trLab .trTrack span{width:30px;height:30px}.trLab .trPane{margin:14px 3%}}

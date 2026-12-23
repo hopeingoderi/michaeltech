@@ -1,0 +1,47 @@
+body>header{padding-block:16px}
+body>header img{max-width:100%}
+body>header .btn,.mtActions .btn{border-radius:12px;background:#194fd1;color:white;box-shadow:0 4px 10px #194fd120}
+body>header .btn:hover,.mtActions .btn:hover{background:#103caa}
+.mtWelcome{background:radial-gradient(ellipse at 85% 15%,#d3faf3,transparent 37%),radial-gradient(ellipse at 70% 98%,#d3dfff,transparent 50%),linear-gradient(125deg,#f8fbff,#e8f2ff);padding:clamp(44px,5.7vw,98px) 0}
+.mtWelcome .wrap,.mtTasks .wrap{width:min(1320px,91%)}
+.mtHero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:6%}
+.mtLabel{display:flex;align-items:center;gap:10px;font-weight:650;color:#115b56;font-size:15px}
+.mtLabel i{background:#0b8971;width:9px;height:9px;border-radius:50%;box-shadow:0 0 0 5px #11aa8a19;margin-left:4px}
+.mtHero h1{font-size:clamp(42px,4.55vw,71px);letter-spacing:-.057em;line-height:1.05;margin:22px 0}
+.mtHero h1 em{color:#1853cd}
+.mtHero p{font-size:clamp(17px,1.4vw,21px);line-height:1.6;color:#374f6d;max-width:45ch}
+.mtActions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.mtActions a{font-size:17px}
+.mtPrivacy{font-size:14px;color:#4c617c;margin-top:17px}
+.mtFrame{position:relative;padding:12px;background:#ffffff7a;border:1px solid white;border-radius:30px;box-shadow:0 21px 60px #16448c1f}
+#mtScreen{background:white;border-radius:21px;overflow:hidden;border:1px solid #112f5d15;box-shadow:0 8px 15px #14478109}
+.mtBar{display:flex;align-items:center;justify-content:space-between;background:#102a54;color:white;padding:14px 6%;font-size:15px;font-weight:600}
+.mtBar span{font-size:12px;letter-spacing:2px;color:#86c8ff}
+.mtBar b{font-size:13px;color:#cddffa}
+.mtDesk{padding:6%}
+.mtDoc{display:flex;align-items:center;gap:13px;color:#455c79;font-size:14px}
+.mtDoc span{font-weight:bold;background:linear-gradient(40deg,#be2946,#ee6157);color:white;padding:24px 8px 6px;border-radius:6px;clip-path:polygon(0 0,70% 0,100% 25%,100% 100%,0 100%)}
+.mtDoc b{font-size:17px;color:#12294b}
+.mtDesk h2{font-size:clamp(21px,1.9vw,29px);margin:22px 0 18px;line-height:1.25}
+.mtFolders{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mtFolders button{padding:15px 4px;background:#f3f7fd;color:#152f57;border:2px solid transparent;border-radius:15px}
+.mtFolders button:hover:enabled,.mtFolders button:focus-visible{border-color:#235bd4;background:#eff4ff}
+.mtFolders button.mtWon{opacity:1;background:#e1faf2;border-color:#139570}
+.mtFolders svg{display:block;width:70%;max-width:82px;height:auto;margin:0 auto 6px;filter:drop-shadow(0 4px 2px #19417018)}
+@media(prefers-reduced-motion:no-preference){.mtFolders svg{transition:transform .23s}.mtFolders button:hover:enabled svg,.mtFolders .mtWon svg{transform:translateY(-5px) rotate(-4deg)}}
+#mtReply{color:#425c78;font-size:15px;margin-top:19px;line-height:1.6}
+#mtReply strong{color:#076851}
+#mtReply a,#mtReply button{padding:0;color:#164ab7;font-size:15px;background:none;text-decoration:underline}
+.mtTasks{padding:clamp(38px,4vw,74px) 0;background:white}
+.mtTasks h2{font-size:clamp(27px,3vw,43px);margin:9px 0 26px}
+.mtLinks{display:grid;gap:18px;grid-template-columns:repeat(4,1fr)}
+.mtLinks a{--ink:#204eb6;--bg:#e3edff;font-weight:400;color:#426080;padding:22px;border:1px solid #d9e4f5;border-radius:19px;box-shadow:0 4px 18px #112f6507}
+.mtLinks a:nth-child(2){--ink:#076958;--bg:#dbf6ee}
+.mtLinks a:nth-child(3){--ink:#6b42b0;--bg:#f0e9ff}
+.mtLinks a:nth-child(4){--ink:#8b4d08;--bg:#fff0d4}
+.mtLinks a:hover,.mtLinks a:focus-visible{border-color:var(--ink);background:var(--bg)}
+.mtLinks b{display:block;color:#0f2849;font-size:19px;margin:13px 0 2px;letter-spacing:-.025em}
+.mtLinks span{width:45px;height:45px;display:grid;place-items:center;background:var(--bg);border-radius:13px;color:var(--ink)}
+.mtLinks svg{width:25px;height:25px;margin:0}
+@media(max-width:970px){.mtLinks{grid-template-columns:repeat(2,1fr)}.mtHero{grid-template-columns:1fr;gap:32px}.mtHero>div{width:min(100%,630px);margin:auto}}
+@media(max-width:530px){.mtLinks{grid-template-columns:1fr;gap:10px}.mtLinks a{padding:14px}.mtLinks span{float:left;margin:3px 14px 0 0}.mtLinks b{margin-top:0}.mtFrame{padding:5px}.mtDesk{padding:15px}.mtHero h1{font-size:clamp(35px,10vw,49px)}.mtFolders{gap:5px}.mtBar{font-size:14px}.mtFolders button{font-size:14px}}

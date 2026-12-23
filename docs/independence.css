@@ -1,0 +1,43 @@
+.core .diLab{padding:0;background:#fff;margin:18px 0;overflow:hidden;border:1px solid #cbd9ed;border-radius:18px;box-shadow:0 10px 26px #1338710e;scroll-margin-top:14px}
+.diCoach{padding:18px 5% 14px}
+.core .diCoach h3{font-size:1.32em;line-height:1.22;outline:none;margin:5px 0}
+.core .diLab p{margin:6px 0;line-height:1.5;max-width:none}
+.diPanel{margin:0 4%;border:1px solid #cbdaf1;overflow:hidden;border-radius:15px;background:#f4f8ff}
+.diTop,.diFile,.diRow,.diActions,.diFoot,.diPrompt{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.diTop{background:linear-gradient(110deg,#122c55,#1c527d);color:white;padding:13px 5%;font-weight:650}
+.diTop span{margin-left:auto;color:#dce9ff;font-weight:500;font-size:.85em}
+.diLab svg{display:block;flex:none;width:23px;height:23px;margin:0}
+.diScene{padding:16px 4%;overflow-wrap:anywhere}
+.diFile{font-size:.94em;color:#435c7a;margin-bottom:12px}
+.diFile b{color:#0f315f;font-size:1.08em}
+.diFile>div{flex:1;min-width:0}
+.diLab .diFile svg{color:#164fb9;width:42px;height:42px;padding:9px;border-radius:12px;background:#deebff}
+.diRow{justify-content:space-between;padding:11px 12px;background:white;border-bottom:1px solid #dce6f7;color:#354f6f;font-size:.94em}
+.diRow b{color:#163961}
+.diBadge,#diAdvice:not(:empty){background:#dff5eb;color:#075a48;border-radius:10px;padding:11px 14px;font-size:.95em;margin:12px 0 0}
+.diBadge.diAmber,#diAdvice:not(:empty){background:#fff0d6;color:#763e0d}
+#diAdvice:not(:empty){margin:0 4% 12px}
+.diDevices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:5px 0}
+.diDevices>div{position:relative;display:grid;justify-items:center;align-content:center;background:white;border:1px solid #b9cdea;padding:13px 3px;border-radius:13px;color:#244779;font-size:.93em}
+.diDevices>div+div:before{content:'→';position:absolute;left:-18px;top:38%;font-weight:700;color:#2761c7}
+.diLab .diDevices svg{height:40px;width:40px;margin-bottom:6px;color:#265acc}
+.diDevices b{font-variant-numeric:tabular-nums;font-size:1.3em;color:#102e56}
+.diDevices .diFresh{border-color:#46a88c;background:#eafff6}
+.diDevices .diFresh svg,.diDevices .diFresh b{color:#06604d}
+@media(prefers-reduced-motion:no-preference){.diScene{animation:diIn .24s ease-out}@keyframes diIn{from{transform:translateY(4px);opacity:.65}}}
+.diPrompt,.diLetter{background:#fff;border-radius:13px;padding:18px;border:1px solid #bdcfe8}
+.diPrompt{flex-direction:column;text-align:center}
+.diLab .diPrompt svg{height:45px;width:45px;color:#2456c1}
+.diLetter span{color:#8b3914;font-size:.9em}
+.diActions{padding:14px 4%;border-top:1px solid #cbdaf1;background:#fff}
+.diLab button{margin:0;white-space:normal;overflow-wrap:anywhere;padding:12px 14px;font-size:.94em;line-height:1.4;max-width:100%}
+.diActions button{flex:1 1 145px}
+.diLab .soft{border:1px solid #c5d6f2;color:#174697;background:#eef5ff}
+.diLab .diScene button{margin:9px 6px 0 0}
+.diLab button:hover,.diLab button:focus-visible{background:#1549ae;color:white;outline:2px solid #83aeff;outline-offset:1px}
+.diFoot{margin:14px 4%}
+.diFoot .diPrimary{margin-left:auto}
+.diSafe{font-size:.85em;color:#405b7c;margin:0 4% 16px}
+.core .diInputs label{display:block;padding:6px 0;margin:0;background:none;font-weight:600;color:#193958}
+.core .diInputs input{display:block;width:100%;padding:11px;margin-top:4px;border:1px solid #8aa9d1;background:white;font:inherit;font-weight:400;border-radius:9px}
+@media(max-width:520px){.diDevices>div{font-size:.8em}.diDevices b{font-size:1.1em}.diLab .diDevices svg{width:30px;height:30px}.diLab button{font-size:.88em;padding:10px}.diFoot .diPrimary{width:100%}.diActions button{flex-basis:100%}.diTop{gap:6px}.diTop span{font-size:.78em}}

@@ -1,4 +1,4 @@
-units[0][2]='Have you ever added up the cost of two things at a shop? A computer can help. You tell it the prices and ask it to add them. It follows your instructions and shows the total. Let’s give each of those steps a name.'
+units[0][2]="A computer is an electronic device that follows instructions. Imagine buying bread and apples. How does the checkout turn two prices into one total? Try it below. CHF means Swiss francs."
 units[1][2]='Imagine carrying your computer to class. Would it fit in your bag? Now imagine writing a long letter at home. Would you like a big screen? Start with what you want to do. You don’t need to know any brand names.'
 units[2][2]='Picture a desk. You work on a letter, spread papers across the desk and put the finished letter in a drawer. Your computer has parts that do similar jobs. The parts you can touch are called hardware. The instructions they follow are called software.'
 units.push(

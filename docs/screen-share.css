@@ -1,0 +1,45 @@
+.core .ssLab{padding:0;background:white;border:1px solid #cad9ee;border-radius:18px;overflow:hidden;box-shadow:0 12px 28px #1839600d;margin:18px 0;scroll-margin-top:12px}
+.ssHeading{padding:19px 5% 16px}
+.core .ssHeading h3{margin:4px 0 8px;font-size:1.32em;outline:none}
+.core .ssHeading p{margin:0;max-width:none;line-height:1.48}
+.ssConsole{background:linear-gradient(145deg,#102442,#14213b);padding:16px 4%;color:white}
+.ssBar,.ssActions,.ssBottom,.ssPick,.ssTabs,.ssPaper>div:first-child{display:flex;align-items:center;gap:9px;justify-content:space-between;flex-wrap:wrap}
+.ssBar{font-size:.92em;padding-bottom:12px;border-bottom:1px solid #354968}
+.ssBar span{font-size:.9em;color:#c7dafc}
+.ssBar .ssLive{color:#83f1cd}
+.ssTwin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0 16px}
+.ssTwin strong{font-size:.9em}
+.ssDisplay,.ssIdle{height:196px;margin-top:7px;border-radius:11px;overflow:hidden;position:relative}
+.ssIdle{display:grid;justify-items:center;align-content:center;gap:8px;font-size:.88em;background:#263959;color:#e2edff;text-align:center}
+.ssLab svg{width:21px;height:21px;margin:0;display:block;flex:none}
+.ssIdle svg{width:44px;height:44px;padding:9px;border-radius:50%;background:#445f85}
+.ssDisplay{background:#e7efff;color:#162d53;display:flex;flex-direction:column}
+.ssTabs{background:#bcd0ed;padding:4px 4px 0;gap:4px;flex-wrap:nowrap}
+.ssLab button.ssBtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:#304769;color:white;font-size:15px;margin:0;padding:11px;border-radius:10px;white-space:normal;line-height:1.35}
+.ssLab .ssTabs .ssBtn,.ssTabs span{flex:1;background:transparent;color:#2a4063;padding:9px 3px;font-size:14px;text-align:center;border-radius:7px 7px 0 0;font-weight:650}
+.ssTabs .on,.ssTabs .ssBtn[aria-pressed=true]{background:white;color:#12356b}
+.ssPaper,.ssMail{background:white;flex:1;padding:12px 7%;font-size:.9em}
+.ssPaper>div:first-child{font-size:.87em;color:#4c607f;border-bottom:1px solid #dbe5f4;padding-bottom:6px;margin-bottom:7px}
+.ssChart{height:62px;display:flex;gap:6%;align-items:end;background:repeating-linear-gradient(to bottom,transparent 0 14px,#edf3fd 14px 15px)}
+.ssChart i{height:55%;flex:1;background:#4b7ded;border-radius:4px 4px 0 0}
+.ssChart i:nth-child(2){height:80%}.ssChart i:nth-child(3){height:42%}.ssChart i:nth-child(4){height:93%;background:#0a8b75}.ssChart i:nth-child(5){height:65%}
+.ssGoals{color:#066659;margin-top:6px;line-height:1.6}
+.ssMail{background:#fff4eb;color:#84321a}
+.ssMail div{border-top:1px solid #eccab8;padding:8px 0;margin-top:6px}
+.ssFull{padding:10px;background:#869dd0}
+.ssPop{position:absolute;bottom:9px;right:5px;background:#752641;color:white;border:2px solid #ffccde;padding:7px 10px;border-radius:7px;font-size:13px;box-shadow:0 3px 8px #25112933}
+.ssPick{display:grid;grid-template-columns:repeat(3,1fr);align-items:stretch}
+.ssPick .ssBtn{flex-direction:column}
+.ssPick .ssBtn[aria-pressed=true]{background:#1656cb;box-shadow:inset 0 0 0 2px #9ec9ff}
+.ssStatus{font-size:.92em;line-height:1.5;margin:15px 0;color:#e0ebff}
+.ssActions{justify-content:center;gap:15px}
+.ssLab .ssActions button{background:#2561dd;padding:12px 17px}
+.ssLab .ssActions .ss-stop{background:#ba3248}
+.ssLab .ssBtn.ssCue{outline:3px solid #ffcc53;outline-offset:2px}
+.ssLab .ssTabs .ssBtn.ssCue{outline-offset:-3px;background:#fff3d4;color:#463015}
+.ssLab .ssBtn:hover:enabled,.ssLab .ssBtn:focus-visible{color:white;background:#1849ac;box-shadow:inset 0 0 0 2px #9ac9ff}
+.ssBottom{padding:12px 4%;color:#4a617e;font-size:.83em}
+.ssLab .ss-restart{background:#edf4ff;color:#194995}
+.core.largeText .ssDisplay,.core.largeText .ssIdle{height:250px}
+@media(max-width:640px){.ssTwin{gap:9px}.ssConsole{padding:12px 3%}.ssLab .ssTabs .ssBtn,.ssTabs span{font-size:12px;min-width:0;overflow-wrap:anywhere;padding:11px 1px}.ssLab .ssPick button{font-size:14px;padding:9px 3px}.ssPaper,.ssMail{font-size:14px;padding:8px}.ssDisplay,.ssIdle{height:230px}.ssPaper>div:first-child{gap:4px;flex-wrap:wrap}.ssFull{padding:4px}.ssTabs{padding:2px;gap:2px}.ssTwin strong{font-size:14px}.ssPick{gap:7px}.ssGoals{line-height:1.45}.ssLab .ssActions button{padding:11px}}
+@media(max-width:400px){.ssTabs{flex-direction:column;align-items:stretch}.ssLab .ssTabs .ssBtn,.ssTabs span{padding:7px 1px}.ssDisplay,.ssIdle{height:260px}.ssLab .ssPick button{font-size:13px;overflow-wrap:anywhere}.ssTwin strong{font-size:13px}.ssGoals{font-size:13px}}
