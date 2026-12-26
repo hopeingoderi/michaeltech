@@ -23,7 +23,7 @@ function file(j,b){
 }
 function again(){el('mtScreen').innerHTML=mini();el('mtScreen').querySelector('button').focus()}
 function home(u){
- const count=units.length+webUnits.length
+ const count=units.length+webUnits.length+officeLab.count
  return `<section class="mtWelcome"><div class="wrap mtHero">
  <div><div class="mtLabel"><i></i> Early access · ${count} free lessons</div>
  <h1>${u[5]}<br><em>${u[6]}</em></h1>
@@ -32,7 +32,7 @@ function home(u){
  <div class="mtPrivacy">No account needed. Your progress stays in this browser.</div></div>
  <div class="mtFrame"><div id="mtScreen">${mini()}</div></div></div></section>
  <section class="mtTasks"><div class="wrap"><small>Start where you are</small><h2>What would you like to do today?</h2>
- <div class="mtLinks">${tasks.map(([url,title,desc,d])=>`<a href="#${url}"><span>${icon(d)}</span><b>${title} →</b>${desc}</a>`).join('')}</div></div></section>`
+ <a class="officeEntry" href="#level2"><b>New · Office Productivity</b> <span>Explore all 30 lessons, from documents to presentations →</span></a><div class="mtLinks">${tasks.map(([url,title,desc,d])=>`<a href="#${url}"><span>${icon(d)}</span><b>${title} →</b>${desc}</a>`).join('')}</div></div></section>`
 }
 return {home,file,again}
 })()

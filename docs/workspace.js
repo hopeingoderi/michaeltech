@@ -2,9 +2,9 @@ let focused=false,large=false
 const groups=[[0,3,'First steps'],[3,8,'Mouse & keyboard'],[8,11,'Windows'],[11,17,'Files & folders'],[17,20,'Independent skills']]
 const onlineGroups=[[0,5,'First steps online'],[5,8,'Search & evaluate'],[8,12,'Email essentials'],[12,16,'Documents and forms'],[16,18,'Online meetings'],[18,20,'Cloud and sharing'],[20,24,'Security and privacy'],[24,25,'Final project']]
 function workspace(i,body,online=false){
- const level=online?1:0,prefix=online?'digital':'unit',sections=online?onlineGroups:groups
- const scores=online?webState.best:state.scores
- const note=online?i+100:i
+ const office=online==='office',level=office?2:online?1:0,prefix=office?'office':online?'digital':'unit',sections=office?officeLab.groups:online?onlineGroups:groups
+ const scores=office?officeLab.data.best:online?webState.best:state.scores
+ const note=office?i+200:online?i+100:i
 
  return `<section class="study"><div class="studybar"><a href="#level${level}">← ${titles[level]}</a><button class="soft" id="focusView" aria-pressed="${focused}" onclick="focusView()">${focused?'Show panels':'Focus mode'}</button></div>
  <div class="desk ${focused?'quiet':''}">
@@ -17,15 +17,17 @@ function workspace(i,body,online=false){
  <label for="memo">My lesson notes</label><textarea id="memo" rows="4" maxlength="1800" placeholder="What helped me today?" oninput="storeMemo(${note},this.value)"></textarea><div id="memoMsg" role="status">Stored in this browser only. Avoid personal details.</div><button class="clearNote" onclick="if(confirm('Clear this lesson note?')){document.querySelector('#memo').value='';storeMemo(${note},'')}">Clear note</button>
  </details></div></section>`
 }
-function storeMemo(i,value){let msg=document.querySelector('#memoMsg');try{if(i>=100){webState.notes[i-100]=value;save();if(!persistent)throw Error()}else localStorage.setItem('mt-note-'+i,value);msg.textContent='Saved in this browser only.'}catch{msg.textContent='Storage unavailable. Copy your note before leaving.'}}
-function mountDesk(i,online=false){const narrow=matchMedia('(max-width: 1120px)').matches;document.querySelectorAll('.rail').forEach(r=>r.open=!narrow);try{document.querySelector('#memo').value=(online?webState.notes[i]:localStorage.getItem('mt-note-'+i))||''}catch{document.querySelector('#memoMsg').textContent='Local storage unavailable.'}
+function storeMemo(i,value){let msg=document.querySelector('#memoMsg');try{if(i>=100){if(i>=200)officeLab.data.notes[i-200]=value;else webState.notes[i-100]=value;save();if(!persistent)throw Error()}else localStorage.setItem('mt-note-'+i,value);msg.textContent='Saved in this browser only.'}catch{msg.textContent='Storage unavailable. Copy your note before leaving.'}}
+function mountDesk(i,online=false){const narrow=matchMedia('(max-width: 1120px)').matches;document.querySelectorAll('.rail').forEach(r=>r.open=!narrow);try{document.querySelector('#memo').value=(online==='office'?officeLab.data.notes[i]:online?webState.notes[i]:localStorage.getItem('mt-note-'+i))||''}catch{document.querySelector('#memoMsg').textContent='Local storage unavailable.'}
 let list=document.querySelector('.scrollpath'),current=document.querySelector('#path'+i);list.scrollTop=current.offsetTop-list.clientHeight/2}
 function focusView(){focused=!focused;document.querySelector('.desk').classList.toggle('quiet',focused);let b=document.querySelector('#focusView');b.textContent=focused?'Show panels':'Focus mode';b.setAttribute('aria-pressed',focused)}
 function lessonTurn(i,online){
+ if(online==='office')return officeLab.turn(i)
  const prefix=online?'digital':'unit',total=online?webUnits.length:units.length
  return `<div class="row turn webTurn" role="navigation" aria-label="Lesson navigation"><a href="#${i?prefix+(i-1):online?'level1':'level0'}">${i?'← Previous lesson':'← All lessons'}</a><a href="#${i===total-1?'dashboard':prefix+(i+1)}">${i===total-1?'My learning':'Next lesson'} →</a></div>`
 }
 function lessonStatus(i,online=false){
+ if(online==='office')return officeLab.progress(i)
  const scores=online?webState.best:state.scores,done=online?webState.done:state.practice
  const count=scores.filter(n=>n===3).length,score=scores[i]
  const tried=online?score>0||webState.attempts?.[i]:score!==null
